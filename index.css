@@ -1,0 +1,75 @@
+/* Importando uma fonte mais moderna e elegante do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* Substituindo a cor sólida por um gradiente suave e moderno */
+    background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    /* Efeito de gradiente no texto misturando as cores dos seus botões */
+    background: linear-gradient(90deg, #ff4c4c, #4caf50);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 2px 4px 10px rgba(0,0,0,0.05);
+    margin-bottom: 10px;
+}
+
+.container-botoes {
+    display: flex;
+    gap: 25px; /* Substitui as margins laterais dos botões de forma mais limpa */
+    margin-top: 30px;
+}
+
+button {
+    padding: 16px 40px;
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    border: none;
+    border-radius: 50px; /* Bordas mais arredondadas (estilo "pílula") */
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    /* Transição mais suave e elástica */
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Efeito tátil quando o botão é clicado */
+button:active {
+    transform: scale(0.92);
+}
+
+/* --- BOTÃO VERMELHO --- */
+.botao-vermelho {
+    background-color: #ff4c4c;
+    /* Sombra colorida para dar um efeito de brilho/neon sutil */
+    box-shadow: 0 8px 20px rgba(255, 76, 76, 0.3); 
+}
+
+.botao-vermelho:hover {
+    background-color: #ff2a2a;
+    box-shadow: 0 12px 25px rgba(255, 76, 76, 0.5);
+    transform: translateY(-5px); /* Faz o botão "flutuar" ao passar o mouse */
+}
+
+/* --- BOTÃO VERDE --- */
+.botao-verde {
+    background-color: #4caf50;
+    box-shadow: 0 8px 20px rgba(76, 175, 80, 0.3);
+}
+
+.botao-verde:hover {
+    background-color: #388e3c;
+    box-shadow: 0 12px 25px rgba(76, 175, 80, 0.5);
+    transform: translateY(-5px);
+}
